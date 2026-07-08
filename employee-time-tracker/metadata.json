@@ -1,0 +1,6 @@
+{
+  "name": "Employee Time Tracker",
+  "description": "מערכת דיווח נוכחות לעובדים מותאמת לעברית (RTL) עם סנכרון ל-Google Sheets ומצב סימולציה מובנה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
